@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple E-commerce</title>
+  <link rel="stylesheet" href="styles.min.css" />
+</head>
+<body>
+
+<header>
+  <h1>My Shop</h1>
+  <nav>
+    <button id="filterBtn">Filter by Category</button>
+    <select id="categoryFilter" style="display:none;">
+      <option value="all">All</option>
+      <option value="electronics">Electronics</option>
+      <option value="clothing">Clothing</option>
+    </select>
+  </nav>
+</header>
+
+<main id="productContainer">
+  <!-- Products will be injected here dynamically -->
+</main>
+
+<script src="app.min.js" defer></script>
+</body>
+</html>
